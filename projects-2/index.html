@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMI Calculator</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f6fa;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+
+    .container {
+      background: #fff;
+      padding: 20px 30px;
+      border-radius: 8px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      width: 300px;
+      text-align: center;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+    }
+
+    input {
+      width: 100%;
+      padding: 8px;
+      margin: 8px 0;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+    }
+
+    button {
+      width: 100%;
+      padding: 10px;
+      background: #3498db;
+      border: none;
+      color: #fff;
+      font-size: 16px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #2980b9;
+    }
+
+    .result {
+      margin-top: 15px;
+      font-weight: bold;
+      color: #2c3e50;
+    }
+
+    .category {
+      margin-top: 10px;
+      padding: 5px;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+
+    .underweight { background: #f1c40f; }
+    .normal { background: #2ecc71; color: #fff; }
+    .overweight { background: #e67e22; color: #fff; }
+    .obese { background: #e74c3c; color: #fff; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>BMI Calculator</h2>
+    <form action="#">
+        <input type="number" id="weight" placeholder="Weight (kg)" min="1">
+        <input type="number" id="height" placeholder="Height (cm)" min="30">
+        <button type="submit">Calculate BMI</button>
+    </form>
+
+    <div class="result" id="bmiResult">Your BMI: —</div>
+    <div class="category" id="bmiCategory"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
